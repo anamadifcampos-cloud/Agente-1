@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Sales - Pro Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+    <div class="max-w-md mx-auto bg-white min-h-screen pb-20 shadow-2xl">
+        
+        <div class="bg-emerald-600 p-6 rounded-b-3xl shadow-lg">
+            <div class="flex justify-between items-center text-white">
+                <h1 class="text-xl font-bold">WhatsApp IA Agent</h1>
+                <div class="bg-emerald-400 px-3 py-1 rounded-full text-xs animate-pulse">Conectado</div>
+            </div>
+        </div>
+
+        <div class="flex border-b text-center text-sm font-medium text-gray-500">
+            <div class="flex-1 py-4 border-b-2 border-emerald-600 text-emerald-600">Configuração</div>
+            <div class="flex-1 py-4">Automação de Grupos</div>
+        </div>
+
+        <div class="p-6 space-y-6">
+            <section class="bg-emerald-50 p-4 rounded-2xl border border-emerald-100">
+                <h2 class="font-bold text-emerald-800 mb-3"><i class="fas fa-users-cog mr-2"></i>Postagem em Grupos</h2>
+                
+                <label class="block text-xs font-bold text-gray-500 mb-1">PRODUTO PARA DIVULGAR</label>
+                <select class="w-full p-3 bg-white border rounded-xl mb-4 outline-none">
+                    <option>Produto A - Verão 2024</option>
+                    <option>Serviço de Consultoria</option>
+                </select>
+
+                <label class="block text-xs font-bold text-gray-500 mb-1">INTERVALO ENTRE POSTS (MINUTOS)</label>
+                <input type="number" value="15" class="w-full p-3 bg-white border rounded-xl mb-4 outline-none">
+
+                <div class="flex items-center justify-between bg-white p-3 rounded-xl shadow-sm">
+                    <span class="text-sm text-gray-600">Postar em todos os grupos?</span>
+                    <input type="checkbox" class="w-5 h-5 accent-emerald-500" checked>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="font-bold text-gray-700 mb-2">Preview do Post (IA)</h2>
+                <div class="bg-gray-50 p-4 rounded-lg border italic text-sm text-gray-600">
+                    "Olá pessoal! 👋 Acabamos de receber o [Produto A] em estoque. Ele é perfeito para quem busca [Benefício]. Restam poucas unidades! Responda 'EU QUERO' para garantir o seu."
+                </div>
+            </section>
+
+            <button class="w-full bg-emerald-600 text-white font-bold py-4 rounded-2xl shadow-xl active:scale-95 transition-all">
+                INICIAR CICLO DE VENDAS
+            </button>
+        </div>
+
+        <nav class="fixed bottom-0 max-w-md w-full bg-white border-t flex justify-around p-3 text-gray-400">
+            <i class="fas fa-home text-emerald-600"></i>
+            <i class="fas fa-box"></i>
+            <i class="fas fa-chart-line"></i>
+            <i class="fas fa-cog"></i>
+        </nav>
+    </div>
+</body>
+</html>
